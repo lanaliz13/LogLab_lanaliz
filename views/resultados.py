@@ -60,7 +60,6 @@ def exibir():
     with aba3:
         relatorio()
 
-
 def receita():
 
     st.subheader("Desempenho financeiro")
